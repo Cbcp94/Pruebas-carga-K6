@@ -1,0 +1,23 @@
+-----------------------------------------------------------------------------------------
+Hallazgos:
+-----------------------------------------------------------------------------------------
+1. El sistema o API demostro eficacia al tener un 0.00% de fallos (http_req_failed). El
+   Servidor proceso todas sus peticiones de manera correcta al rededor de 593 peticiones,
+   el 100% de sus Validaciones pasaron.
+2. El login responde de manera correcta con status 201.
+3. El sistema mantuvo un ritmo constante de 18.83 peticiones por segundo con referencia
+   a los usuarios virtuales.
+4. Se obtiene un promedio bueno para un Login.
+5. P95: el 95% de los usuarios entra en menos de 0.6 segundos.
+6. La Saturación de VUs, presento 7 iteraciones caidas, significa que el escenario 
+   solicito mas trabajo del que podia ejecutar con los VUs asignados. Se permitio 30
+   y se solicito (max=37) de ahi las 7 iteraciones caida.
+7. El Bajo consumo del ancho de banda con el consumo de 16 kB/s recibidos y 4.2 kb/s 
+   enviados, todo estos datos nos da a entender que su rendimiento no es afectado por
+   el tamaño de datos.
+
+-----------------------------------------------------------------------------------------
+Conclusiones:
+-----------------------------------------------------------------------------------------
+1. En conclusión el servicio es confiable bajo la carga configurada, no hubo error de
+   servidor ni en red.
